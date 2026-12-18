@@ -838,3 +838,46 @@ body:has(.lp-root) {
     transform: scale(1.05);
   }
 }
+
+/* ---- Request: what happens next, and the note under the button ------------------------------------------------------ */
+
+.lp-next {
+  display: grid;
+  gap: 0.85rem;
+  margin: 1.75rem 0 0;
+  padding: 0;
+  list-style: none;
+  counter-reset: lp-next;
+  max-width: 34rem;
+}
+.lp-next li {
+  position: relative;
+  padding-left: 2.5rem;
+  counter-increment: lp-next;
+  line-height: 1.5;
+}
+.lp-next li::before {
+  content: counter(lp-next);
+  position: absolute;
+  left: 0;
+  top: 0.05rem;
+  display: grid;
+  place-items: center;
+  width: 1.65rem;
+  height: 1.65rem;
+  border-radius: 50%;
+  background: var(--lit);
+  color: #2b2410;
+  font-size: 0.875rem;
+  font-weight: 600;
+}
+.lp-form-note {
+  margin: 0;
+  font-size: 0.875rem;
+  line-height: 1.5;
+  color: var(--muted-foreground);
+}
+.lp-form-note a {
+  color: inherit;
+  text-underline-offset: 0.15em;
+}
