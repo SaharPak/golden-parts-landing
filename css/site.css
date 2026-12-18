@@ -1,0 +1,57 @@
+/* The base of the page: fonts and the few app tokens the illustrations read. The page's own look is landing.css;
+   the editor illustrations are pictures.css and app-pieces.css. */
+
+:root {
+  --font-display: "Instrument Serif", Georgia, serif;
+  --font-sans: "Geist", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --background: #f6f2ea;
+  --primary: #7a5c00;
+  --primary-foreground: #ffffff;
+  --muted-foreground: #5c574d;
+  --lit: #e9c46a;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+.lp-page {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  font-family: var(--font-sans);
+}
+
+img,
+svg,
+video {
+  max-width: 100%;
+}
+
+.skip-link {
+  position: absolute;
+  left: 1rem;
+  top: -4rem;
+  z-index: 100;
+  padding: 0.6rem 1rem;
+  border-radius: 0.5rem;
+  background: #16140f;
+  color: #f6f2ea;
+  text-decoration: none;
+}
+.skip-link:focus {
+  top: 1rem;
+}
