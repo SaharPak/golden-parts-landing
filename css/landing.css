@@ -881,3 +881,22 @@ body:has(.lp-root) {
   color: inherit;
   text-underline-offset: 0.15em;
 }
+
+/* ---- Hero proof line ---------------------------------------------------------------------------------------------- */
+.lp-hero-proof {
+  flex-basis: 100%;
+  margin: 0.25rem 0 0;
+  font-size: 0.9375rem;
+  line-height: 1.5;
+  color: var(--muted-foreground);
+  text-align: center;
+}
+.lp-hero-proof strong {
+  color: var(--ink);
+  font-weight: 600;
+}
+@media (min-width: 56rem) {
+  .lp-hero-proof {
+    text-align: left;
+  }
+}
